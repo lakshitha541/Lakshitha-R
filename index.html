@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head><!-- Injected code, this is not present in original code --><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script class="neq3ehc2" src="/neq3ehc2_console.js" crossorigin="anonymous"></script>
+    <script class="neq3ehc2">
+      if(window.eruda){
+        eruda.init({
+          theme: 'dark'
+        });
+
+        eruda._shadowRoot.querySelector('.eruda-entry-btn').style.display = 'none';
+
+        sessionStorage.setItem('__console_available', true);
+        document.addEventListener('showconsole', function () {eruda.show()});
+        document.addEventListener('hideconsole', function () {eruda.hide()});
+      }else if(document.querySelector('c-toggler')){
+        document.querySelector('c-toggler').style.display = 'none';
+      }
+      setTimeout(function(){
+        var scripts = document.querySelectorAll('.neq3ehc2');
+        scripts.forEach(function(el){document.head.removeChild(el)});
+      }, 0);
+    </script><!-- Injected code, this is not present in original code -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lakshitha — Interactive Portfolio</title>
+  <meta name="description" content="Portfolio of Lakshitha — 2nd year BCA student at Arcot Sri Mahaalakshmi Women's College" />
+
+  <style>
+    :root{
+      --bg:#007BFF; /* blue background */
+      --accent:#0ea5e9; /* bright blue */
+      --muted:#f1f1f1;
+      --card-bg:rgba(255,255,255,0.95);
+      --glass: rgba(255,255,255,0.6);
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#0f172a;background:var(--bg);}
+    a{color:var(--accent);text-decoration:none}
+
+    header{position:sticky;top:0;backdrop-filter: blur(6px);background:linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.6));border-bottom:1px solid rgba(10,10,10,0.04);z-index:40}
+    .container{max-width:var(--maxw);margin:0 auto;padding:1rem}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .logo{display:flex;align-items:center;gap:.6rem;font-weight:700}
+    .logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+    .navlinks{display:flex;gap:1rem}
+    .btn{background:var(--accent);color:white;padding:.45rem .7rem;border-radius:8px;border:0;cursor:pointer}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:2rem;align-items:center;padding:3rem 0}
+    .card{background:var(--card-bg);padding:1.5rem;border-radius:14px;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+    h1{font-size:clamp(1.6rem,2.6vw,2.4rem);margin:0}
+    p.lead{color:#333;margin-top:.6rem}
+
+    .skills,.hobbies{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.8rem}
+    .skill,.hobby{background:var(--glass);padding:.35rem .6rem;border-radius:999px;font-size:.9rem}
+
+    footer{padding:2rem 0;color:white;text-align:center}
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .navlinks{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo" aria-hidden>
+          <span class="dot"></span>
+          <span>Lakshitha</span>
+        </div>
+        <div class="navlinks" role="navigation" aria-label="Main">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#hobbies">Hobbies</a>
+          <a href="#resume">Resume</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <h1>Hi, I'm Lakshitha 👋</h1>
+        <p class="lead">I am studying <strong>2nd year BCA</strong> at <strong>Arcot Sri Mahaalakshmi Women's College</strong>. I build interactive web pages, small apps, and love clean UI.</p>
+      </div>
+      <aside class="card">
+        <h3>Quick Info</h3>
+        <p>Email: <a href="mailto:lakshitha@example.com">lakshitha@example.com</a></p>
+        <p>Phone: +91 98xxxxxxx</p>
+      </aside>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>I am a 2nd year BCA student at Arcot Sri Mahaalakshmi Women's College. I enjoy turning ideas into interactive websites and experimenting with JavaScript.</p>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Responsive Design</span>
+        <span class="skill">Git</span>
+      </div>
+    </section>
+
+    <section id="hobbies" class="card">
+      <h2>Hobbies</h2>
+      <div class="hobbies">
+        <span class="hobby">Reading</span>
+        <span class="hobby">Drawing</span>
+        <span class="hobby">Playing Badminton</span>
+        <span class="hobby">Coding Projects</span>
+      </div>
+    </section>
+
+    <section id="resume" class="card">
+      <h2>Resume</h2>
+      <p>You can download my resume here:</p>
+      <a class="btn" href="Lakshitha_Resume.pdf" download>Download Resume</a>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Lakshitha — Arcot Sri Mahaalakshmi Women's College</p>
+  </footer>
+</body>
+</html>
